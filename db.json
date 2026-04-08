@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Running Shoes",
+    "price": 2999,
+    "category": "Footwear",
+    "stock": 25,
+    "rating": 4.5,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 2,
+    "name": "Adidas T-Shirt",
+    "price": 1299,
+    "category": "Clothing",
+    "stock": 40,
+    "rating": 4.2,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 3,
+    "name": "Puma Backpack",
+    "price": 1999,
+    "category": "Accessories",
+    "stock": 15,
+    "rating": 4.6,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 4,
+    "name": "Apple iPhone 13",
+    "price": 59999,
+    "category": "Electronics",
+    "stock": 10,
+    "rating": 4.8,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 5,
+    "name": "Samsung Smart TV",
+    "price": 45999,
+    "category": "Electronics",
+    "stock": 8,
+    "rating": 4.4,
+    "image": "https://via.placeholder.com/150"
+  }
+]
